@@ -1,6 +1,6 @@
-# Sports Hub — Payments Service
+# SportHub â€” Payments Service
 
-This is the **payments** microservice for **Sports Hub**, our web app for booking sports courts/facilities and signing up for trainer-led activities.
+This is the **payments** microservice for **SportHub**, our web app for booking sports courts/facilities and signing up for trainer-led activities.
 
 ## What this service does
 
