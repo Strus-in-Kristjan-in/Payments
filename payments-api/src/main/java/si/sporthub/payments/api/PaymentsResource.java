@@ -1,6 +1,7 @@
 package si.sporthub.payments.api;
 
 import jakarta.enterprise.context.ApplicationScoped;
+import jakarta.ws.rs.Path;
 import jakarta.ws.rs.core.Response;
 import si.sporthub.payments.api.generated.PaymentsApi;
 import si.sporthub.payments.api.generated.model.CreatePaymentRequest;
@@ -13,6 +14,7 @@ import java.time.OffsetDateTime;
 import java.util.List;
 import java.util.UUID;
 
+@Path("/")
 @ApplicationScoped
 public class PaymentsResource implements PaymentsApi {
 
