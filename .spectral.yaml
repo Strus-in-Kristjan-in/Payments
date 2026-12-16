@@ -1,4 +1,4 @@
-extends: ["spectral:oas"] # loads spectrals built in openapi ruleset
+extends: ["spectral:oas"] # loads spectrals built in openapi specification ruleset
 rules:
   operation-operationId: error # fails linting iwth an error not warning (missing operation id)
   operation-tags: error # same but this is missing tag

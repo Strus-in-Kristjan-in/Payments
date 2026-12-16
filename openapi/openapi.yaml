@@ -4,7 +4,7 @@ info:
   description: Manages payment records, idempotent checkout initiation, and payment provider webhooks.
   version: 0.1.0
 servers:
-  - url: http://localhost:8083/v1
+  - url: http://localhost:8083/v1 # what the paths resolve to so http://localhost:8083/v1/payments foe example
 tags:
   - name: Payments
     description: Create and inspect payments
