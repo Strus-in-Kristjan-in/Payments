@@ -1,12 +1,12 @@
-package si.sportshub.payments.api;
+package si.sporthub.payments.api;
 
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.ws.rs.core.Response;
-import si.sportshub.payments.api.generated.PaymentsApi;
-import si.sportshub.payments.api.generated.model.CreatePaymentRequest;
-import si.sportshub.payments.api.generated.model.Payment;
-import si.sportshub.payments.api.generated.model.PaymentPage;
-import si.sportshub.payments.api.generated.model.PaymentStatus;
+import si.sporthub.payments.api.generated.PaymentsApi;
+import si.sporthub.payments.api.generated.model.CreatePaymentRequest;
+import si.sporthub.payments.api.generated.model.Payment;
+import si.sporthub.payments.api.generated.model.PaymentPage;
+import si.sporthub.payments.api.generated.model.PaymentStatus;
 
 import java.net.URI;
 import java.time.OffsetDateTime;

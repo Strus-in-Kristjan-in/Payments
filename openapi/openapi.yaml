@@ -1,6 +1,6 @@
 openapi: 3.1.0
 info:
-  title: Sports Hub Payments API
+  title: SportHub Payments API
   description: Manages payment records, idempotent checkout initiation, and payment provider webhooks.
   version: 0.1.0
 servers:
@@ -284,7 +284,7 @@ components:
         type:
           type: string
           format: uri
-          example: 'https://sportshub.si/problems/already-paid'
+          example: 'https://sporthub.si/problems/already-paid'
         title:
           type: string
           example: Payment conflict

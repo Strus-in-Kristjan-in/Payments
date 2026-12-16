@@ -1,9 +1,9 @@
-package si.sportshub.payments.api;
+package si.sporthub.payments.api;
 
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.ws.rs.core.Response;
-import si.sportshub.payments.api.generated.WebhooksApi;
-import si.sportshub.payments.api.generated.model.PaymentWebhookRequest;
+import si.sporthub.payments.api.generated.WebhooksApi;
+import si.sporthub.payments.api.generated.model.PaymentWebhookRequest;
 
 @ApplicationScoped
 public class WebhooksResource implements WebhooksApi {
